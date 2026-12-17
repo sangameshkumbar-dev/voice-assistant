@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Audio cache
+audio_cache/
+
+# VS Code (keep .vscode tracked for team config)
+# .vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
